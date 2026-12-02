@@ -96,6 +96,13 @@ float:right
 
 }
 
+footer{
+
+    margin-top: 20px;
+    border-top: 2px solid #333;
+    text-align: center;
+}
+
 footer a{
 
     text-decoration: none;
@@ -298,7 +305,8 @@ figure img{
     
 }
 
-.contact-card h1{
+.contact-card h2{
+    margin-top: 20px;
     grid-column:1/4;
     text-align: center;
     padding: 40px;
@@ -387,4 +395,8 @@ button{
     margin-top: 10px;
     font-weight: bold;
     font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+p{
+    padding:0;
 }
