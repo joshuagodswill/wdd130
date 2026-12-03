@@ -406,12 +406,12 @@ button{
 
 .contact-aside{
 
-    width:100%;
+    max-width:1200px;
     height: 100%;
     display: block;
     background-color: var(--primary-color);
     margin: 0 auto;
-    padding: 6%;
+    padding: 20px;
     border: none;
     color: aqua;
     object-fit: cover;
@@ -432,4 +432,10 @@ button{
     color: var(--seconsary-color);
     padding: 20px;
     
+}
+
+main img{
+
+    width: 150px;
+    height: auto;
 }
