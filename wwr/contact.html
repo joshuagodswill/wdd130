@@ -31,7 +31,7 @@
 
     
     <section class="contact-hero">
-        <h1>joshua Godswill-WDD130</h1>
+        <p>joshua Godswill-WDD130</p>
         <p>
             No65 Aggrey Road<br>
             River state,Portharcourt<br>
@@ -51,30 +51,30 @@
                 assist you!</p>
             <form>
                 <fieldset>
-                    <label for="Name">Name</label>
-                    <input type="text" class="Name" id="Name" placeholder="joshua Godswill" required>
-                    <label for="Emai">Email</label>
-                    <input type="Email" id="Emai" class="Email" placeholder="2017godswill@gmail.com" required>
+                    <label for="FullName">FullName</label>
+                    <input type="text" class="FullName" id="FullName" placeholder="joshua Godswill" required>
+                    <label for="Email">Email</label>
+                    <input type="Email" id="Email" class="Email" placeholder="2017godswill@gmail.com" required>
                 </fieldset>
 
                 <fieldset>
                     <legend>Message purpose</legend>
-                    <input type="radio" id="General-Inquires" value="General-Inquires" required>
+                    <input type="radio" id="General-Inquires" name="purpose" value="General-Inquires" required>
                     <label for="General-Inquires">General-Inquires</label>
-                    <input type="radio" id="Reservation-Question" value="Reservation-question" required>
+                    <input type="radio" id="Reservation-Question" name="purpose" value="Reservation-question" required>
                     <label for="Reservation-Question">Reservation-Question</label>
-                    <input type="radio" id="Website-suggestion" value="Website-suggestion" required>
+                    <input type="radio" id="Website-suggestion" name="purpose" value="Website-suggestion" required>
                     <label for="Website-suggestion">Website-Suggestion</label>
                 </fieldset>
 
                 <fieldset>
                     <legend>message</legend>
                     <label for="comment"></label>
-                    <textarea id="comment" rows="4"></textarea>
+                    <textarea id="comment" rows="4" name="comment"></textarea>
                 </fieldset>
 
                 <fieldset>
-                    <input type="checkbox" id="subscription" value="subscription" required>
+                    <input type="checkbox" id="subscription" name="subscription" value="subscription" required>
                     <label for="subscription">Please Subscribe Me To The Newsletter</label>
                     <button value="submit">Get in Touch</button>
                 </fieldset>
@@ -145,6 +145,8 @@
 
 
         </article>
+        </nav>
+        
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
