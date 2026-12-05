@@ -218,6 +218,7 @@ p{
     width:100%;
     text-align:justify;
     padding-right:15px;
+    padding:0;
 }
 
 .hero happy img{
@@ -390,10 +391,6 @@ button{
     font-family:Georgia, 'Times New Roman', Times, serif
 }
 
- p{
-    padding:0;
-}
-
 .contact-aside{
     width:80%;
     max-width:1200px;
@@ -423,12 +420,6 @@ button{
     
 }
 
-main img{
-
-    width: 150px;
-    height: auto;
-}
-
 .inquires{
     text-align: center;
 
@@ -444,5 +435,27 @@ main img{
     display: grid;
     grid-template-columns: 600px 600px;
 }
+
+footer nav{
+    text-decoration: none;
+    list-style-type: none;
+}
+footer nav li{
+    text-decoration: none;
+    list-style-type: none;
+    padding: 15px;
+}
+.navp{
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px;
+    padding: 20px;
+}
+
+.contact-hero{
+    grid-row: 1/3;
+}
+
 
 
