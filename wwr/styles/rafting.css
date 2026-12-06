@@ -458,4 +458,109 @@ footer nav li{
 }
 
 
+/*
+ index.html 
+*/
+
+.herodiv img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    
+}
+
+.first-main{
+    display: grid;
+    grid-template-columns:400px 400px;
+    gap: 45px;
+
+    
+}
+
+.firstsection{
+    grid-column: 1/-1;
+    width:100%;
+    height: 100%;
+
+    
+}
+
+.secondsection{
+    grid-column: 1/-1;
+    
+}
+
+.imgh1{
+
+    position:absolute;
+    top:50%;
+    left:20%;
+    color: var(--seconsary-color);
+    font-weight: bold;
+    background-color: #1b4965;
+    
+
+}
+
+.herodiv{
+     position: relative;
+     height: 400px;
+     height: 100%;
+
+}
+
+.imgp{
+
+    position:absolute;
+    top:58%;
+    left:11%;
+    display: block;
+    font-weight: bold;
+}
+
+.index-form label{
+
+    margin: 10px;
+}
+
+.index-form{
+    display: flex;
+}
+
+.index-form img{
+margin-left: 20px;
+
+}
+
+.index-form button{
+margin-right: 20px;
+margin-bottom: 13px;
+font-weight: bolder;
+font-family:Georgia, 'Times New Roman', Times, serif
+
+}
+
+.fourthsection figcaption{
+
+    background-color:var(--primary-color);
+    font-weight: bolder;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+    color: #fff;
+}
+
+.thirdsection figcaption{
+
+    background-color:var(--primary-color);
+    font-weight: bolder;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+    color: #fff;
+}
+
+
+
 
