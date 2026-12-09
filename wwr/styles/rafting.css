@@ -461,6 +461,11 @@ footer nav li{
 /*
  index.html 
 */
+
+.sec2{
+
+    text-align: center;
+}
 .herodiv img{
     width: 100%;
     height: 100%;
