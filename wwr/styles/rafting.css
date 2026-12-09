@@ -717,7 +717,7 @@ th{
     background-color:var(--seconsary-color);
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: 20px;
-    font-weight: 18px;
+    font-size: 18px;
     
 }
 
@@ -820,9 +820,14 @@ figcaption p{
 
 .foot-section button img,.tripshero button img{
   width: 15%;
-     heigh:40%;
+     height:40%;
    
    
+}
+
+.packages{
+
+    text-align: center;
 }
 
 
