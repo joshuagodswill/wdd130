@@ -24,9 +24,12 @@ h1{
 
 aside{
 
-    width:200px;
-    height:auto;
-    position:relative;
+    width:20rem;
+    margin: 1rem;
+    border:1px solid rgba(0, 0, 0, 0.2);
+    padding: 1rem;
+    background-color: #eee;
+    color: #333;
 
 }
 
@@ -47,14 +50,14 @@ main img{
     height: 500px;
     float: right;
     margin:0 0 1rem 1rem;
-    box-shadow: 0 0 30% gray;
+    box-shadow: 0 0 10px gray;
     
 }
 
 
 
 aside img{
-    width: 150px;
+    width: 200px;
     height: auto;
     
 
