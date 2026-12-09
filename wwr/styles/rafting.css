@@ -461,14 +461,15 @@ footer nav li{
 /*
  index.html 
 */
-
 .herodiv img{
     width: 100%;
     height: 100%;
     object-fit: cover;
-    display: block;
+    
+
     
 }
+
 
 .first-main{
     display: grid;
@@ -559,6 +560,267 @@ font-family:Georgia, 'Times New Roman', Times, serif
     border-radius: 10px;
     margin-top: 10px;
     color: #fff;
+}
+
+
+
+/*  trips section    */
+
+.tripshero{
+
+    width:100%;
+    height:100%;
+}
+
+
+
+.tripshero img{
+
+width:100%;
+height: 100%;
+
+}
+
+.trips-main{
+display:grid;
+grid-template-columns: 2fr;
+
+gap: 20px;
+
+}
+
+.figsection{
+    display: grid;
+    grid-template-columns: 0.5fr 0.5fr 0.5fr;
+    gap:25px;
+}
+
+.tripshero{
+grid-column: 1/-1;
+position: relative;
+
+}
+
+.h1-tripsmain{
+position: absolute;
+top: 90px;
+font-weight: bolder;
+left: 40px;
+color:var(--seconsary-color);
+
+
+padding: 20px;
+
+
+
+}
+
+.tripsmain-p{
+
+    position: absolute;
+    top: 190px;
+    padding: 25px;
+    font-size: 20px;
+    color:white;
+    font-weight: bold;
+    left: 30px;
+}
+
+.tripshero button{
+position: absolute;
+top:270px;
+font-weight: bold;
+font-size: 20px;
+display: flex;
+   justify-content: center;
+   gap:5px;
+
+}
+
+.figsection h2{
+    grid-column: 1/4;
+text-align: center;
+padding: 30px;
+
+}
+
+.criver{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px
+}
+
+.tripsherodiv img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter:brightness(60%);
+
+    
+}
+
+.criver div{
+ width:100%;
+ height:200px;
+    
+}
+
+.criver div img{
+    width:100%;
+    height:200px;
+    object-fit: cover;
+    border-radius: 20px;
+    
+}
+.criverh2{
+    text-align: center;
+}
+
+.criver p{
+
+
+}
+
+.pspan{
+
+    font-weight: bolder;
+    font-size: 20px;
+    text-align: justify;
+}
+
+.criverp img{
+    width:30px;
+    height:30px;
+    margin-top: 5px;
+    display: flex;
+}
+
+.tablesec table{
+
+    width:100%;
+    height:100%;
+    border: 2px solid black;
+}
+
+th{
+
+    width: 100%;
+     border: 1px solid black;
+    margin: 40px;
+    font-family:sans-serif;
+    letter-spacing: 1px;
+    padding: 30px;
+    color: var(--primary-color);
+    background-color:var(--seconsary-color);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    font-weight: 18px;
+    
+}
+
+tr{
+    background-color:var(--primary-color);
+    color: #fff;
+    font-weight: 700;
+    
+    
+
+}
+
+td{
+    padding: 15px;
+}
+
+.foot-section{
+    width: 100%;
+    height: 30%;
+    
+}
+
+.foot-section img{
+
+width: 100%;
+height: 30%;
+position:relative;
+filter:brightness(60%);
+}
+
+.foot-section h2{
+    top:2700px; 
+    margin-left: 20px;
+    padding: 10px;
+  
+
+    position: absolute;
+    
+    background-color: var(--seconsary-color);
+}
+
+.foot-section p{
+
+    position: absolute;
+    top: 2740px;
+    font-weight: bold;
+     margin-left: 50px;
+     font-weight: bold;
+     font-size: large;
+
+  
+    color: var(--seconsary-color);
+}
+
+.foot-section button{
+position: absolute;
+    top: 2800px;
+    font-weight: bold;
+     margin-left: 50px;
+     font-weight: bold;
+     font-size: large;
+     heigh:40%;
+     display: flex;
+   justify-content: center;
+   gap:5px;
+
+}
+
+.figsection figcaption{
+
+    background-color: var(--primary-color);
+    color: white;
+    width: 103%;
+    height: 50%;
+    border-radius: 0 0 5px 5px;
+    
+}
+
+.figsection h2{
+    color:var(--seconsary-color);
+    padding: 40px;
+    
+}
+
+figcaption img{
+   width: 50px;
+   height: 50px;
+}
+
+figcaption h2{
+    display: flex;
+}
+
+
+figcaption p{
+    text-align: center;
+    padding:5px;
+}
+
+
+.foot-section button img,.tripshero button img{
+  width: 15%;
+     heigh:40%;
+   
+   
 }
 
 
