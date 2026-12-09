@@ -511,13 +511,15 @@ footer nav li{
 
 }
 
-.imgp{
+.herodiv button{
 
     position:absolute;
     top:58%;
     left:11%;
     display: block;
     font-weight: bold;
+    font-size: 20px;
+
 }
 
 .index-form label{
